@@ -1,0 +1,193 @@
+% !TEX program = xelatex
+% ===========================================================
+% Yanda Cheng -- 工程博士求职简历（面向三峡集团）
+% Compile with: XeLaTeX
+% ===========================================================
+
+\documentclass[letterpaper,10pt]{article}
+
+% ---------- Packages ----------
+\usepackage{iftex}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\setlist[itemize]{noitemsep, topsep=3pt, left=1.5em}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+
+% ---------- Engine compatibility ----------
+\ifPDFTeX
+\fi
+\ifXeTeX
+  \usepackage{fontspec}
+  \usepackage{xeCJK}
+\fi
+\ifLuaTeX
+  \usepackage{fontspec}
+  \usepackage{luatexja}
+  \usepackage{luatexja-fontspec}
+\fi
+
+% ---------- Fonts ----------
+\ifXeTeX
+  \IfFontExistsTF{Microsoft YaHei}{
+    \setCJKmainfont[Scale=1.12]{Microsoft YaHei}
+    \setCJKsansfont[Scale=1.12]{Microsoft YaHei}
+  }{
+    \setCJKmainfont[Scale=1.12]{Noto Sans CJK SC}
+    \setCJKsansfont[Scale=1.12]{Noto Sans CJK SC}
+  }
+\fi
+\ifLuaTeX
+  \IfFontExistsTF{Microsoft YaHei}{
+    \setmainjfont{Microsoft YaHei}
+  }{
+    \setmainjfont{Noto Sans CJK SC}
+  }
+\fi
+\linespread{1.03}\selectfont
+
+% ---------- Page Style ----------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ---------- Margins ----------
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.9in}
+\addtolength{\textheight}{1.15in}
+
+% ---------- Section Formatting ----------
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{5pt plus 1pt minus 1pt}{3pt}
+
+% ---------- Custom Commands ----------
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \small#2 \\
+    \textit{\small#3} & \textit{\small#4} \\
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\projheading}[2]{
+  \vspace{1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textit{\small#2} \\
+  \end{tabular*}\vspace{2pt}
+}
+
+\newcommand{\resumeSubHeadingList}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+\newcommand{\projItemListStart}{\begin{itemize}[leftmargin=0.2in, topsep=3pt]}
+\newcommand{\projItemListEnd}{\end{itemize}\vspace{2pt}}
+
+% =================================================================
+\begin{document}
+% =================================================================
+
+% ---------- Header ----------
+\begin{center}
+  {\large \textbf{程彦达}}
+\end{center}
+\vspace{-4pt}
+\noindent\small
++1-859-338-3379 \quad|\quad
+\href{mailto:nickcp39@gmail.com}{nickcp39@gmail.com} \quad|\quad
+https://yanda-cheng.com \quad|\quad
+LinkedIn \quad|\quad
+Google Scholar
+
+\vspace{-4pt}
+
+% ---------- 教育背景 ----------
+\section{教育背景}
+\begin{itemize}[leftmargin=0.0in, label={}, itemsep=2pt, topsep=2pt]
+  \item \textbf{电气与计算机 工程博士} \hfill \textit{纽约州立大学布法罗分校（SUNY），美国纽约州} \hfill 绩点 4.0 / 4.0 \hfill 2021--2026（预计毕业）
+  \item \textbf{电气与计算机 工程硕士} \hfill \textit{康奈尔大学（常青藤），美国纽约州} \hfill 2020--2021
+  \item \textbf{电气与计算机 工程学士}\hfill \textit{肯塔基大学，美国} \hfill 2015--2020
+\end{itemize}
+\vspace{-2pt}
+
+% ---------- 工作经历 ----------
+\section{工作经历}
+\begin{itemize}[leftmargin=0in, label={}]
+
+  \vspace{-3pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{SGLang（大规模 AI 推理框架）} & 美国加州 Mountain View（远程） \\
+    \textit{AI 基础设施工程师} & \textit{2025年8月 -- 2026年2月} \\
+  \end{tabular*}\vspace{-2pt}
+  \begin{itemize}[leftmargin=0.2in, topsep=3pt]
+    \item 为 SGLang 推理框架实现 \textbf{GLM-Image 多 GPU 序列并行（SP）}支持（\textbf{\#18077}），使大规模生成式模型能够进行分布式分片推理，建立可复现的延迟与显存基线，支撑工业级高分辨率生成任务上线。
+    \item 定位并修复高并发场景下 HTTP 工具的文件描述符泄漏缺陷（\textbf{\#12047}）；在 5000 次请求、100 并发线程压力测试下实现 0 失败，p99 延迟低于 30\,ms，系统稳定性显著提升。
+    \item 修复推理框架依赖缺失问题（\textbf{\#17900}），补全关键依赖包，使 Wan2.1 等大模型能够在全新环境中\textbf{开箱即用}，大幅降低工程落地成本。
+    \item 构建 \textbf{Qwen} 系列模型在多种并行配置下的\textbf{性能基准测试体系}，输出 p99 延迟与吞吐量基线，为大模型工程化部署策略提供量化依据。
+  \end{itemize}
+
+  \vspace{3pt}
+  \vspace{-3pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{HydroSense Tech} & 北京 \\
+    \textit{联合创始人 / 智慧水利与 AI 系统工程师} & \textit{2015年 -- 至今（兼职）} \\
+  \end{tabular*}\vspace{-2pt}
+  \begin{itemize}[leftmargin=0.2in, topsep=3pt]
+    \item 联合创立面向水文监测与智慧水利场景的物联网高精度传感公司，\textbf{主导端到端 AI 系统设计}；产品覆盖多个国家的市政防洪、水资源管理及工业排水客户，具备大规模工程落地经验。
+    \item 针对 1000 台以上分布式传感设备的\textbf{水文数据采集需求}，设计统一遥测数据模型并构建云端实时流处理管道，涵盖去重、质量标注与滑动窗口特征派生（累计降雨量、雨强、均值/方差）；将特征流写入时序数据库、原始数据归档至对象存储，支撑全流域设备数据溯源与离线回放分析。
+    \item 作为跨多个国家、覆盖 1000 台以上设备的\textbf{流域 AI 预报系统架构负责人}，设计三层推理体系：站点级短期洪水预警、流域级 24 小时日前径流预报，以及融合政府气象与水文观测数据的多源 Fusion 验证层；建立完整 \textbf{MLOps 体系}，涵盖实验追踪、模型注册、灰度发布与\textbf{指标劣化自动回滚}，保障模型在汛期等关键场景下的持续安全迭代。
+    \item 设计并部署\textbf{端侧 1D-CNN}（PyTorch 训练、INT8 量化）用于传感器实时温度漂移补偿；经离线回放与现场 A/B 测试验证，在数千以上设备规模下将测量 MAE \textbf{降低 15\%}，显著提升水文数据可靠性。
+    \item \textbf{专利：}作为共同发明人持有 3 项已授权专利，覆盖水文传感器阵列的 ML 漂移补偿与 EMI 抑制算法（2017--2023）。
+  \end{itemize}
+
+  \vspace{3pt}
+  \vspace{-3pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{赛诺智能科技（美国）} & 美国纽约州纽约市 \\
+    \textit{AI 数据分析与系统工程实习生} & \textit{2024年5月 -- 2024年8月} \\
+  \end{tabular*}\vspace{-2pt}
+  \begin{itemize}[leftmargin=0.2in, topsep=3pt]
+    \item 与集团内领域专家合作，构建 2000+ 条面向内部知识库的结构化问答与检索评测数据集，制定标注规范与质量抽检流程；支撑 LLaMA（LoRA）微调与 RAG 系统落地，使回答幻觉率降低 50\%，检索召回率提升至 90\%。
+    \item 设计端到端 AI 评估框架，定义标签体系（准确性、覆盖度、一致性）并配套自动化指标与 Python 误差分析脚本；将幻觉率从 30\% 降至 15\%，为集团 AI 系统上线提供可量化的质量管控基线。
+    \item 实现模块化知识检索与数据流管线：文本切分与摄取、基于 FAISS 的向量存储、检索重排序层，通过 FastAPI 提供服务接口，并利用 Docker 完成本地私有化部署，满足集团数据安全与合规要求。
+    \item 建立 Git 协作规范与系统可观测性方案（结构化日志、延迟与错误率监控面板），交付可复现的 Docker 镜像与部署文档，确保 AI 服务在生产环境中持续稳定运行。
+  \end{itemize}
+
+\vspace{-2pt}
+\end{itemize}
+
+% ---------- 代表性论文 ----------
+\section{代表性论文（第一 / 共同作者，同行评审）}
+\begin{itemize}[leftmargin=0.2in, itemsep=1pt]
+  \item \small \textbf{Cheng Y.}, Huang C., et al. 纵向多模态数据建模与结局预测，\textit{npj Imaging}，\textbf{2026}
+  \item \small \textbf{Cheng Y.}, Huang C., Bing R.W., et al. 面向小样本场景的多模态评估与推断，\textit{Med-X}，\textbf{2025}
+  \item \small \textbf{Cheng Y.}, Zheng W., et al. Noise2Noise 无监督去噪网络在成像中的应用，\textit{Biomed.\ Optics Express}，\textbf{2024}\quad（14 次引用）
+  \item \small \textbf{Cheng Y.}, Huang C., et al. 双扫描三维重建与结构分析方法，\textit{IEEE Trans.\ UFFC}，\textbf{2023}\quad（21 次引用）
+  \item \small Huang C., \textbf{Cheng Y.}, et al. 自适应加权的多模态定位与增强方法，\textit{Photoacoustics}，\textbf{2025}\quad（4 次引用）
+  \item \small Zhang H., ..., \textbf{Cheng Y.}, et al. 多模态自动化采集流程与生成式分析，\textit{IEEE Trans.\ Medical Imaging}，\textbf{2025}\quad（8 次引用）
+  \item \small Liu X., \textbf{Cheng Y.}, et al. 可穿戴光学传感的时序多模态信号估计，\textit{J.\ Biomed.\ Optics}，\textbf{2021}\quad（38 次引用）
+\end{itemize}
+\vspace{1pt}
+\noindent\small 共计 SCI 论文 11 篇；Google Scholar 引用约 100 次；收录于 npj Imaging、IEEE TMI、IEEE TUFFC、Photoacoustics、BOE、Med-X、JBO 等期刊
+
+% ---------- 技术技能 ----------
+\section{技术技能}
+\noindent
+\small
+\textbf{智能感知与物联网系统：} 多传感器数据采集、实时流处理、EMI 抑制；嵌入式端侧推理；水文传感器网络部署与运维 \\
+\textbf{AI / 机器学习 / 大模型：} Transformer、LoRA 微调、RAG 系统、扩散模型、多模态融合；大模型推理加速与工程化部署 \\
+\textbf{水文与工程数据分析：} 时间序列预测（降雨/径流/水位）、回归与分类、ROC/AUC、统计检验（Python/R/SPSS）；流域级多源数据融合分析 \\
+\textbf{工程研发与 MLOps：} 数据治理与质量控制、实验追踪、模型注册、灰度发布与自动回滚、A/B 测试；\\
+\textbf{编程：} Python、C/C++、MATLAB、R、SQL；PyTorch、scikit-learn、Pandas、OpenCV、FastAPI \\
+
+\vspace{-2pt}
+
+\end{document}
+

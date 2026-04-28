@@ -1,0 +1,193 @@
+\documentclass[letterpaper,10pt]{article}
+
+% ---------- Packages ----------
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\setlist[itemize]{noitemsep, topsep=4pt, left=1.5em}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[sfdefault]{roboto}
+
+% ---------- Page Style ----------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ---------- Margins ----------
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.9in}
+\addtolength{\textheight}{1.15in}
+
+% ---------- Section Formatting ----------
+\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{5pt plus 1pt minus 1pt}{3pt}
+
+% ---------- Commands ----------
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1 pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}\vspace{0.5pt}
+}
+
+\newcommand{\resumeSubHeadingList}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+% ---------- Document ----------
+\begin{document}
+
+% ---------- Header ----------
+\begin{center}
+  {\Large \textbf{Yanda Cheng}} \\
+  \vspace{2pt}
+  \small +1 (859)338 3379 \textbar\ \href{mailto:nickcp39@gmail.com}{nickcp39@gmail.com} \textbar\
+\href{https://linkedin.com/in/yanda-cheng-4888a216b}{linkedin.com/in/yanda-cheng-4888a216b} \textbar\
+\href{https://github.com/Nickcp39}{https://github.com/Nickcp39}
+
+\end{center}
+\vspace*{-10pt}
+\vspace*{-5pt}
+% ---------- Summary (merged with Skills/Keywords) ----------
+% ---------- Summary ----------
+
+
+
+
+
+
+% ---------- Education ----------
+\section{Education}
+\begin{itemize}[leftmargin=0.0in, label={}, itemsep=2pt, topsep=2pt]
+  \item \textbf{PhD} in Biomedical Engineering \textit{| University at Buffalo, Buffalo, NY}\hfill GPA: 4.0/4.0 \hfill 2021--2026 (Expected)
+  \item \textbf{Master}  in Biomedical Engineering\textit{| Cornell University, Ithaca, NY} \hfill 2020--2021
+  \item \textbf{Bachelor}  in Electrical and Computer Engineering\textit{| University of Kentucky, Lexington, KY} \hfill 2015--2020
+\end{itemize}
+
+
+\vspace*{-10pt}
+% ---------- Experience ----------
+\section{Work Experience}
+\begin{itemize}[leftmargin=0in, label={}]
+
+\item 
+\textbf{HydroSense Tech LLC}    \hfill     — Machine Learning \& Imaging Systems Engineer  
+\hfill Remote \textit{Sep 2017 -- Present (Part Time); \item \hfill May 2023 -- Sep 2023 (Full Time)}
+\begin{itemize}[leftmargin=0.2in, topsep=1pt]
+  \item Supported long-term product growth and contributed to \textbf{multi-million} revenue expansion by developing and benchmarking embedded ML solutions against \textbf{Fortune 500} competitors under real-world field constraints.
+  \item Designed and deployed a secure \textbf{C++ based firmware} and ML software pipeline across RS-485, Bluetooth, and Wi-Fi networks with OTA updates, enabling \textbf{remote integration and fleet-scale rollouts} for thousands of deployed devices.
+  \item Developed real-time \textbf{sensor analytics} for laser-based hardware, including an on-device \textbf{CNN for temperature-drift compensation}; improved long-term calibration stability and enhanced weight-estimation accuracy in production environments.
+  \item \textbf{Patents:} Co-inventor on multiple filings covering algorithmic and hardware innovations (signal processing, drift compensation, EMI mitigation, Deep learning), filed 2017–2023.
+\end{itemize}
+
+  
+
+
+\vspace*{-1pt}
+
+\item \textbf{Seno Medical} \hfill — Applied Machine Learning Engineer Intern
+\hfill Buffalo, NY \textit{May 2025 -- Aug 2025}
+\begin{itemize}[leftmargin=0.2in, topsep=1pt]
+  \item Partnered with clinicians to curate a high-quality \textbf{domain QA dataset} for medical imaging; fine-tuned \textbf{LLaMA (LoRA)} and benchmarked retrieval baselines (\textbf{BM25, MiniLM}) to improve factual accuracy in clinical responses.
+  \item Designed a full \textbf{evaluation harness}—label schema, metrics, and error-analysis scripts—enabling standardized validation; reduced hallucination rate by \textbf{15\%} and raised Recall@5 to \textbf{90\%} on expert-annotated sets.
+  \item Engineered a \textbf{secure on-premises deployment} pipeline (FastAPI + Docker) compliant with PHI regulations, including runnable demos, documentation, and a lightweight review UI for hospital networks.
+  \item Contributed to an agile, cross-functional team through weekly model/code reviews and issue tracking; ensured reproducibility and smooth project handoff post-internship.
+\end{itemize}
+
+
+
+
+\vspace*{-1pt}
+
+\item 
+\textbf{Roswell Park Comprehensive Cancer Center} \hfill — Data Infrastructure Engineer  
+\hfill Buffalo, NY \textit{Sep 2021 -- May 2023}
+\begin{itemize}[leftmargin=0.2in, topsep=1pt]
+  \item Developed a modular \textbf{data subsystem} integrated with the hospital’s central warehouse, automating ingestion of imaging and EHR metadata via \textbf{Airflow} and \textbf{AWS Redshift} under strict \textbf{PHI compliance}.  
+  \item Implemented \textbf{ETL validation jobs} in Python (pandas, SQLAlchemy) and SQL to detect outliers, handle missing values, and maintain schema consistency across databases.  
+  \item Applied \textbf{LASSO regression}, \textbf{SVM classification}, and \textbf{Bayesian modeling} to predict longitudinal treatment outcomes and quantify feature importance.  
+  Deployed a \textbf{FastAPI + Plotly Dash} dashboard for automated monitoring, real-time risk scoring, and cross-department review.  
+\end{itemize}
+
+
+
+
+
+\end{itemize}
+\vspace*{-10pt}
+\vspace*{-2pt}
+% ---------- Projects ----------
+% ---------- Projects ----------
+\section{Projects}
+\begin{itemize}[leftmargin=0.0in, label={}]
+
+  % ---------- Project 1: Edge AI ----------
+\vspace{-3pt}\item
+\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+  \textbf{Edge AI Baby Vital Monitoring System (AWS IoT Greengrass)} \quad \textit{|   Remote} & \quad May 2024 -- Aug 2024 \\
+\end{tabular*}\vspace{-1mm}
+\begin{itemize}[leftmargin=0.2in]
+  \item \small Developed a \textbf{production-ready edge AI system} for continuous infant vital monitoring, integrating embedded sensors, on-device PyTorch inference, and AWS IoT Greengrass for local anomaly detection.
+  \item \small Enabled \textbf{offline operation and data caching} with AWS Greengrass v2, ensuring uninterrupted monitoring and automatic synchronization to \textbf{AWS S3} once connectivity resumed.
+  \item \small Containerized the entire pipeline with \textbf{Docker}, automated model updates via \textbf{AWS Lambda triggers}, and configured \textbf{CloudWatch metrics} for system health tracking and anomaly alerts.
+\end{itemize}
+
+
+
+
+\vspace{-3pt}\item
+\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+  \textbf{Real-Time Vision-Guided Robotic System} \hfill \quad \textit{| Student Researcher, Cornell University, NY} & Jan 2021 -- May 2021 \\
+\end{tabular*}\vspace{-1mm}
+\begin{itemize}[leftmargin=0.2in]
+  \item \small Built a \textbf{camera-based robotic vision system} for object detection, tracking, and grasping, integrating \textbf{OpenCV}, \textbf{C++}, and embedded motion control.  
+  \small Implemented real-time \textbf{color segmentation, contour detection}, and \textbf{PID motor control}, achieving stable grasping at \textbf{20–25 FPS} with sub-centimeter accuracy.  
+  \item \small Designed a lightweight perception–action loop with \textbf{A* path planning} and obstacle avoidance, improving object retrieval success rate to \textbf{90\%+}.  
+  \small Calibrated camera–robot geometry and lens distortion, ensuring precise localization across varying lighting and background conditions.  
+\end{itemize}
+
+
+
+
+\end{itemize}
+
+
+
+
+
+\vspace*{-10pt}
+\vspace*{-3pt}
+% ---------- Publications ----------
+% ---------- Publications ----------
+\section{Selected Publications}
+\begin{itemize}[leftmargin=0.2in]
+  \item \small \textbf{Cheng, Y.}, et al., ``Unsupervised Denoising of Photoacoustic Images Based on the Noise2Noise Network,'' \textit{Biomedical Optics Express}, 15(8), 4390–4405, 2024.
+  \item \small \textbf{Cheng, Y.}, et al., ``Enhanced Clinical Photoacoustic Vascular Imaging Through a Skin Localization Network and Adaptive Weighting,'' \textit{Photoacoustics}, 42, 100690, 2025.
+\end{itemize}
+
+
+\vspace*{-10pt}
+\vspace*{-3pt}
+\section{Technical Skills}
+\noindent
+\textbf{Languages:} Python, C/C++, MATLAB, LabVIEW, Bash  
+\textbf{Libraries/Toolkits:} NumPy, OpenCV, SciPy, Scikit-learn, PyVISA, Matplotlib  
+\textbf{Frameworks:} PyTorch, TensorFlow, CUDA, FastAPI, Docker, Git, Linux  
+\textbf{Signal \& Imaging:} DSP filtering, spectral analysis, image reconstruction, calibration, 3D visualization  
+\textbf{Machine Learning:} CNN, UNet, LSTM, Transformer, classical ML (SVM, LASSO, PCA)  
+\textbf{Hardware/Integration:} Embedded C, microcontrollers, sensor interfacing (laser, photodiode, BLE, RS-485), data acquisition, system automation  
+
+
+\end{document}

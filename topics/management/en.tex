@@ -1,0 +1,191 @@
+\documentclass[letterpaper,10pt]{article}
+
+% ---------- Packages ----------
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\setlist[itemize]{noitemsep, topsep=4pt, left=1.5em}
+
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[sfdefault]{roboto}
+
+% ---------- Page Style ----------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ---------- Margins ----------
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+
+\addtolength{\topmargin}{-0.9in}
+\addtolength{\textheight}{1.15in}
+
+% ---------- Section Formatting ----------
+\titleformat{\section}{\Large\bfseries\scshape}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{5pt plus 1pt minus 1pt}{3pt}
+
+% ---------- Commands ----------
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1 pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}\vspace{0.5pt}
+}
+
+\newcommand{\resumeSubHeadingList}{\begin{itemize}[leftmargin=0.0in, label={}]} 
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+% ---------- Document ----------
+\begin{document}
+
+% ---------- Header ----------
+\begin{center}
+  {\Huge \textbf{Yanda Cheng}} \\
+  \vspace{2pt}
+  \small +1-859-338-3379 $|$ \href{mailto:nickcp39@gmail.com}{nickcp39@gmail.com} $|$ 
+  \href{https://linkedin.com/in/yanda-cheng-4888a216b}{linkedin.com/in/yanda-cheng} $|$
+  \href{https://github.com/YandaCheng}{github.com/YandaCheng}
+\end{center}
+\vspace*{-10pt}
+
+% ---------- Summary ----------
+\section*{Professional Summary}
+PhD candidate in Biomedical Engineering with proven experience bridging research, product development, and commercialization. Strong record managing multi-site clinical collaborations, driving AI pipeline deployment, and supporting cross-functional teams in healthcare operations and strategy.
+
+% ---------- Education ----------
+\section{Education}
+\resumeSubHeadingList
+  \resumeSubheading
+    {PhD in Biomedical Engineering}{2021 -- 2026 (Expected)}
+    {University at Buffalo}{Buffalo, NY}
+  \resumeSubheading
+    {MEng in Biomedical Engineering}{2020 -- 2021}
+    {Cornell University}{Ithaca, NY}
+  \resumeSubheading
+    {BS in Electrical and Computer Engineering}{2015 -- 2020}
+    {University of Kentucky}{Lexington, KY}
+\resumeSubHeadingListEnd
+
+\vspace*{-10pt}
+
+% ---------------------- Work Experience ----------------------
+% ---------------------- Work Experience ----------------------
+% ---------------------- Work Experience ----------------------
+\section{Healthcare Strategy \& Project Management Experience}
+
+\begin{itemize}[leftmargin=0in, label={}]
+
+  % --------- Project 1: Breast Cancer Startup ---------
+  \item 
+    \textbf{Translational Research & Startup for Breast Cancer}
+    \hfill
+    Buffalo, NY, 2023–Present
+
+    \vspace{0.25mm}
+    \begin{itemize}[leftmargin=0.2in, topsep=1pt]
+      \item Launching an ongoing \textbf{translational project} for early breast cancer detection using \textbf{photoacoustic imaging}.
+      \item Partnering with local hospitals to design \textbf{patient studies} and validate clinical feasibility.
+      \item Preparing \textbf{pitch decks} and conducting funding talks with early-stage \textbf{investors} and incubators.
+      \item Secured \$3,000 \textbf{startup grant} and multiple \textbf{entrepreneurship prizes}; expanding towards follow-up funding.
+    \end{itemize}
+
+  \vspace{2mm}
+
+  % --------- Project 2: Rain/Snow Sensor ---------
+  \item 
+    \textbf{Innovative Precipitation Sensor from R\&D to Market}
+    \hfill
+    Beijing, China, 2015–Present
+
+    \vspace{0.25mm}
+    \begin{itemize}[leftmargin=0.2in, topsep=1pt]
+      \item Core member of a 20-person team building a \textbf{high-precision precipitation sensor} from concept to market, still \textbf{in progress} for broader scaling.
+      \item Leading iterations of \textbf{R\&D}, prototyping, and production readiness through multiple cycles.
+      \item Engaging in cross-functional meetings and \textbf{resource planning} to align roadmap with market strategy.
+      \item Current \textbf{Top 1} in the field; annual sales reached \textbf{\$1M+} to date, fully \textbf{bootstrapped} without external funding.
+    \end{itemize}
+
+  \vspace{2mm}
+
+  % --------- Project 3: Wound Risk Pipeline ---------
+  \item 
+    \textbf{End-to-End Chronic Wound Risk Prediction Pipeline}
+    \hfill
+    Buffalo, NY, 2024–Present
+
+    \vspace{0.25mm}
+    \begin{itemize}[leftmargin=0.2in, topsep=1pt]
+      \item Driving a multi-center risk scoring framework (\textbf{N=400}) that combines imaging and clinical data to guide patient management.
+      \item Coordinating with clinicians to define \textbf{biomarkers} and ensure \textbf{data quality} and \textbf{class balance}.
+      \item Benchmarking \textbf{LASSO}, \textbf{Random Forest}, and \textbf{SVM} models; maintaining \textbf{AUC} above 0.85 during validation.
+      \item Generating \textbf{risk reports} and presenting results to support treatment planning.
+    \end{itemize}
+
+  \vspace{2mm}
+
+  % --------- Project 4: RAG ---------
+  \item 
+    \textbf{Privacy-Preserving RAG Chatbot for Clinical Guidelines}
+    \hfill
+    Buffalo, NY, 2025–Present
+
+    \vspace{0.25mm}
+    \begin{itemize}[leftmargin=0.2in, topsep=1pt]
+      \item Developing an ongoing offline \textbf{RAG} tool with \textbf{LangChain} and \textbf{FAISS} to index medical PDFs for secure Q\&A.
+      \item Enabling \textbf{traceable} and explainable answers for healthcare staff; optimizing \textbf{LoRA} fine-tuning to improve consistency.
+      \item Deploying prototype with \textbf{FastAPI} and \textbf{Docker}; achieved \textbf{15\% hallucination reduction} so far.
+    \end{itemize}
+
+  \vspace{2mm}
+
+  % --------- Project 5: Other Robotics ---------
+  \item 
+    \textbf{Other Multi-Modal AI, Signal \& Robotics Projects}
+    \hfill
+    Various, 2019–2024
+
+    \vspace{0.25mm}
+    \begin{itemize}[leftmargin=0.2in, topsep=1pt]
+      \item \textbf{Vision-LiDAR SLAM Robot} — Integrated real-time vision-LiDAR fusion and \textbf{A* path planning} for autonomous object collection.
+      \item \textbf{Speech-Controlled Motor} — Built voice intent recognition with \textbf{MFCC} features; deployed real-time motor control on embedded hardware.
+      \item \textbf{Real-Time Video Super-Resolution} — Designed \textbf{LSTM}-based video enhancement pipeline; benchmarked vs \textbf{GAN/UNet}.
+    \end{itemize}
+
+\end{itemize}
+
+
+
+\vspace*{-10pt}
+
+% ---------- Skills ----------
+\section{Key Skills}
+\resumeItemListStart
+  \resumeItem{\textbf{Clinical Data}: Risk scoring, cohort EDA, longitudinal trend analysis}
+  \resumeItem{\textbf{AI Pipelines}: LASSO, Random Forest, SVM, RAG, LoRA fine-tuning}
+  \resumeItem{\textbf{Tools}: Pandas, seaborn, matplotlib, FastAPI, Docker, PACS, Tableau}
+  \resumeItem{\textbf{Stakeholder}: Cross-site coordination, pitch deck preparation, investor engagement, grant writing}
+\resumeItemListEnd
+
+% ---------- Publications ----------
+\section{Selected Publications}
+\resumeItemListStart
+  \resumeItem{\textbf{Cheng, Y.}, et al., ``Unsupervised Denoising of Medical Images Based on the Noise2Noise Network,'' \textit{Biomedical Optics Express}, 2024.}
+  \resumeItem{\textbf{Cheng, Y.}, et al., ``Temporal Video Enhancement via LSTM: Comparing GAN and Transformer Baselines,'' under review, \textit{MICCAI}, 2025.}
+  \resumeItem{\textbf{Cheng, Y.}, et al., ``Hybrid Statistical Frameworks for Longitudinal Imaging Outcome Prediction,'' submitted to \textit{IEEE JBHI}, 2025.}
+  \resumeItem{\textbf{Cheng, Y.}, et al., ``Enhanced Clinical Photoacoustic Vascular Imaging,'' \textit{Photoacoustics}, 2025.}
+\resumeItemListEnd
+
+\end{document}

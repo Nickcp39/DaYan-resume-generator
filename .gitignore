@@ -1,0 +1,27 @@
+# LaTeX 构建产物
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# 输出 PDF（通过 CI 或命令行生成，不入库）
+*.pdf
+
+# Overleaf 原始 zip（源码已解压到对应目录）
+*.zip
+
+# 编译输出目录
+build/
+out/

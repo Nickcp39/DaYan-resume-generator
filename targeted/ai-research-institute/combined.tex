@@ -1,0 +1,282 @@
+% !TEX program = xelatex
+% ===========================================================
+% Yanda Cheng -- 人工智能技术研究所 五级工程师（算法）求职简历
+% 中文版在前，\clearpage 后接英文版
+% Compile with: XeLaTeX
+% ===========================================================
+
+\documentclass[letterpaper,10pt]{article}
+
+% ---------- Packages ----------
+\usepackage{iftex}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\setlist[itemize]{noitemsep, topsep=3pt, left=1.5em}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+
+% ---------- Engine compatibility ----------
+\ifXeTeX
+  \usepackage{fontspec}
+  \usepackage{xeCJK}
+\fi
+\ifLuaTeX
+  \usepackage{fontspec}
+  \usepackage{luatexja}
+  \usepackage{luatexja-fontspec}
+\fi
+
+% ---------- Fonts ----------
+\ifXeTeX
+  \IfFontExistsTF{Microsoft YaHei}{
+    \setCJKmainfont[Scale=1.12]{Microsoft YaHei}
+    \setCJKsansfont[Scale=1.12]{Microsoft YaHei}
+  }{
+    \setCJKmainfont[Scale=1.12]{Noto Sans CJK SC}
+    \setCJKsansfont[Scale=1.12]{Noto Sans CJK SC}
+  }
+\fi
+\linespread{1.03}\selectfont
+
+% ---------- Page Style ----------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ---------- Margins ----------
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.9in}
+\addtolength{\textheight}{1.15in}
+
+% ---------- Section Formatting ----------
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{5pt plus 1pt minus 1pt}{3pt}
+
+% ---------- Custom Commands ----------
+\newcommand{\projheading}[2]{
+  \vspace{1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textit{\small#2} \\
+  \end{tabular*}\vspace{2pt}
+}
+
+% =================================================================
+\begin{document}
+% =================================================================
+
+% #################################################################
+% ######################## 中文版（第一部分） #######################
+% #################################################################
+
+% ---------- 头部 ----------
+\begin{center}
+  {\LARGE \textbf{程彦达}}
+\end{center}
+\vspace{-2pt}
+\noindent\small
++1-859-338-3379 \quad|\quad
+\href{mailto:nickcp39@gmail.com}{nickcp39@gmail.com} \quad|\quad
+https://yanda-cheng.com \quad|\quad
+LinkedIn \quad|\quad
+Google Scholar
+
+\vspace{-4pt}
+
+% ---------- 求职定位 ----------
+\section{求职定位}
+\noindent\small
+应聘\textbf{人工智能技术研究所\ 五级工程师（算法方向）}。计算机/电气工程博士，研究与工程经验聚焦于\textbf{大语言模型应用、知识库构建、RAG 检索系统与智能体搭建}，并具备面向基础设施行业（水利、电力、物联网）的落地经验，熟悉\textbf{私有化部署、合规与可观测性}的全链路工程。
+
+\vspace{-2pt}
+
+% ---------- 教育背景 ----------
+\section{教育背景}
+\begin{itemize}[leftmargin=0.0in, label={}, itemsep=2pt, topsep=2pt]
+  \item \textbf{电气与计算机工程 博士} \hfill \textit{纽约州立大学布法罗分校（SUNY），美国纽约州} \hfill 绩点 4.0 / 4.0 \hfill 2021--2026（预计毕业）
+  \item \textbf{电气与计算机工程 硕士} \hfill \textit{康奈尔大学（常青藤），美国纽约州} \hfill 2020--2021
+  \item \textbf{电气与计算机工程 学士} \hfill \textit{肯塔基大学，美国肯塔基州} \hfill 2015--2020
+\end{itemize}
+\vspace{-2pt}
+
+% ---------- 工作与实习经历 ----------
+\section{工作与实习经历}
+\begin{itemize}[leftmargin=0in, label={}]
+
+  % ==== 1. Seno —— 最贴合 JD，放在最前 ====
+  \vspace{-3pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{赛诺智能科技（美国）} & 美国纽约州纽约市 \\
+    \textit{应用 AI / 知识库与 RAG 系统工程师（实习）} & \textit{2024年5月 -- 2024年8月} \\
+  \end{tabular*}\vspace{-2pt}
+  \begin{itemize}[leftmargin=0.2in, topsep=3pt]
+    \item \textbf{知识库构建：} 与领域专家合作建设面向企业内部知识库的\textbf{2000+ 条结构化问答与检索评测数据集}，制定标注规范、分类体系与质量抽检流程，覆盖\textbf{政策类、风险类、操作类}多类知识，为下游模型训练与评测提供统一数据基线。
+    \item \textbf{大/小模型应用：} 完成 \textbf{LLaMA（LoRA）微调}与 RAG 系统端到端落地，结合检索重排序与提示工程，使回答\textbf{幻觉率从 30\% 降至 15\%}、\textbf{Recall@5 提升至 90\%}，实现"业务问法 → 结构化知识 → 可溯源回答"的完整链路。
+    \item \textbf{智能体雏形：} 实现模块化智能问答代理：文档切分与摄取、\textbf{FAISS 向量检索}、重排序层、LLM 编排与工具调用；通过 FastAPI 提供 API 服务，利用 \textbf{Docker 本地私有化部署}，满足企业级数据安全与合规要求（无数据外发）。
+    \item \textbf{评测体系：} 建立多维度自动化评测框架（准确性、覆盖度、一致性）与 Python 误差分析脚本，搭配结构化日志、延迟/错误率监控面板，为 AI 系统上线提供\textbf{可量化的质量管控基线}。
+  \end{itemize}
+
+  % ==== 2. HydroSense —— 能源/基础设施 domain fit ====
+  \vspace{3pt}
+  \vspace{-3pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{HydroSense Tech（水利与能源基础设施 AI）} & 北京 / 新加坡 \\
+    \textit{联合创始人 / AI 系统架构师（兼职）} & \textit{2015年 -- 至今} \\
+  \end{tabular*}\vspace{-2pt}
+  \begin{itemize}[leftmargin=0.2in, topsep=3pt]
+    \item \textbf{行业场景 AI 落地：} 主导面向\textbf{水文监测、水库与防洪调度、工业排水}等能源与市政基础设施场景的端到端 AI 系统；产品已在多个国家的市政与工业客户部署，具备大规模工程落地经验。
+    \item \textbf{流域级预测智能体：} 作为架构负责人设计三层推理体系——\textbf{站点级短期预警、流域级 24 小时日前预报、多源数据 Fusion 验证}；建立完整 MLOps 体系（实验追踪、模型注册、灰度发布、\textbf{指标劣化自动回滚}），保障汛期等关键时段的模型稳定迭代。
+    \item \textbf{知识与数据治理：} 针对 1000+ 台分布式设备构建统一遥测数据模型与实时流处理管道，完成去重、质量标注、滑动窗口特征派生；特征流入时序库、原始数据归档对象存储，支撑全流域溯源与离线回放。
+    \item \textbf{端侧小模型：} 设计并部署\textbf{端侧 1D-CNN}（PyTorch 训练 + INT8 量化）用于传感器实时温度漂移补偿，经现场 A/B 测试将测量 MAE \textbf{降低 15\%}。
+    \item \textbf{专利：} 作为共同发明人持有 3 项已授权专利，覆盖 ML 漂移补偿与 EMI 抑制算法（2017--2023）。
+  \end{itemize}
+
+  % ==== 3. SGLang —— 大模型基础设施 ====
+  \vspace{3pt}
+  \vspace{-3pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{SGLang（开源大模型推理框架）} & 美国加州 Mountain View（远程） \\
+    \textit{AI 基础设施工程师} & \textit{2025年8月 -- 2026年2月} \\
+  \end{tabular*}\vspace{-2pt}
+  \begin{itemize}[leftmargin=0.2in, topsep=3pt]
+    \item 为 SGLang 实现 \textbf{GLM-Image 多 GPU 序列并行（SP）}支持（\textbf{\#18077}），使大模型能够进行分布式分片推理，建立可复现的延迟/显存基线，支撑工业级高分辨率生成任务上线。
+    \item 定位并修复高并发下 HTTP 工具的文件描述符泄漏（\textbf{\#12047}）：5000 次请求 / 100 并发线程下实现 0 失败，p99 延迟 < 30\,ms。
+    \item 构建 \textbf{Qwen} 系列在多种 SP/TP 并行配置下的\textbf{性能基准测试体系}，为大模型工程化部署提供量化依据。
+  \end{itemize}
+
+\vspace{-2pt}
+\end{itemize}
+
+% ---------- 核心技能 ----------
+\section{核心技能（与岗位对齐）}
+\noindent\small
+\textbf{知识库与 RAG：} 结构化 QA 数据集建设、检索评测体系、FAISS/向量检索、文本切分与摄取、重排序、可溯源回答 \\
+\textbf{大/小模型：} LLaMA / Qwen 微调（LoRA、QLoRA）、量化（INT8）、Prompt 工程、提示模板治理、端侧 1D-CNN \\
+\textbf{智能体工程：} LLM 编排、工具调用、检索+生成+验证闭环、自动化评测、灰度发布与回滚 \\
+\textbf{工程与部署：} FastAPI、Docker、私有化部署、MLflow、结构化日志、观测面板、CI/CD；Python / C/C++ / SQL \\
+\textbf{AI 基础设施：} PyTorch、CUDA、大模型推理（SGLang）、SP/TP 并行、性能基准与回归检测 \\
+\textbf{行业 domain：} 能源与基础设施数据建模（水利、防洪、水库调度），多源数据融合
+
+\vspace{-2pt}
+
+% ---------- 代表性论文 ----------
+\section{代表性论文（第一 / 共同作者，同行评审）}
+\begin{itemize}[leftmargin=0.2in, itemsep=1pt]
+  \item \small \textbf{Cheng Y.}, Huang C., et al. 纵向多模态数据建模与结局预测，\textit{npj Imaging}，\textbf{2026}
+  \item \small \textbf{Cheng Y.}, Zheng W., et al. 基于 Noise2Noise 的无监督去噪网络，\textit{Biomed.\ Optics Express}，\textbf{2024}\quad（14 次引用）
+  \item \small \textbf{Cheng Y.}, Huang C., et al. 双扫描三维重建与结构分析，\textit{IEEE Trans.\ UFFC}，\textbf{2023}\quad（21 次引用）
+  \item \small Zhang H., ..., \textbf{Cheng Y.}, et al. 多模态自动化采集与生成式分析，\textit{IEEE Trans.\ Medical Imaging}，\textbf{2025}
+\end{itemize}
+\vspace{1pt}
+\noindent\small SCI 论文 11 篇；Google Scholar 引用约 100 次
+
+\vspace{-2pt}
+
+% #################################################################
+% ######################## English Version ########################
+% #################################################################
+
+\clearpage
+
+\begin{center}
+  {\LARGE \textbf{Yanda Cheng}}
+\end{center}
+\vspace{-2pt}
+\noindent\small
++1-859-338-3379 \quad|\quad
+\href{mailto:nickcp39@gmail.com}{nickcp39@gmail.com} \quad|\quad
+https://yanda-cheng.com \quad|\quad
+LinkedIn \quad|\quad
+Google Scholar
+
+\vspace{-4pt}
+
+% ---------- Summary ----------
+\section{Summary}
+\noindent\small
+Applying for \textbf{AI Research Institute -- Level-5 Engineer (Algorithm)}. ECE PhD with research and industry experience focused on \textbf{LLM applications, knowledge-base construction, RAG retrieval systems, and agent building}. Deployment track record in infrastructure domains (hydrology, power-adjacent, IoT), including \textbf{on-prem serving, compliance, and observability}.
+
+\vspace{-2pt}
+
+% ---------- Education ----------
+\section{Education}
+\begin{itemize}[leftmargin=0.0in, label={}, itemsep=2pt, topsep=2pt]
+  \item \textbf{PhD} in Electrical \& Computer Engineering \hfill \textit{University at Buffalo (SUNY), NY} \hfill GPA 4.0 / 4.0 \hfill 2021--2026 (Expected)
+  \item \textbf{MEng} in Electrical \& Computer Engineering \hfill \textit{Cornell University, NY} \hfill 2020--2021
+  \item \textbf{BS} in Electrical \& Computer Engineering \hfill \textit{University of Kentucky, KY} \hfill 2015--2020
+\end{itemize}
+\vspace{-2pt}
+
+% ---------- Experience ----------
+\section{Work \& Internship Experience}
+\begin{itemize}[leftmargin=0in, label={}]
+
+  \vspace{-3pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{Seno Medical (USA)} & New York, NY \\
+    \textit{Applied AI Intern -- Knowledge Base \& RAG Systems} & \textit{May 2024 -- Aug 2024} \\
+  \end{tabular*}\vspace{-2pt}
+  \begin{itemize}[leftmargin=0.2in, topsep=3pt]
+    \item \textbf{Knowledge base:} Curated \textbf{2{,}000+ structured QA and retrieval-eval items} across policy, risk, and operational categories with domain experts; defined labeling spec, taxonomy, and QC workflow as the training/eval baseline for downstream models.
+    \item \textbf{LLM application:} Delivered end-to-end \textbf{LLaMA (LoRA) fine-tuning} plus RAG with retriever/re-ranker and prompt engineering; \textbf{hallucination dropped from 30\% to 15\%}, \textbf{Recall@5 reached 90\%}, producing traceable answers from query to structured knowledge.
+    \item \textbf{Agent-style orchestration:} Built a modular retrieval agent -- chunking/ingest, \textbf{FAISS vector store}, re-ranker, LLM orchestration with tool calls; served via FastAPI, \textbf{Dockerized for on-prem deployment}, meeting enterprise data-security / no-egress constraints.
+    \item \textbf{Evaluation:} Multi-dim automated harness (factuality, coverage, consistency) + Python error analysis, with structured logs and latency/error dashboards for quantitative QA gates before production.
+  \end{itemize}
+
+  \vspace{3pt}
+  \vspace{-3pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{HydroSense Tech (Infra-AI for water \& energy)} & Beijing / Singapore \\
+    \textit{Co-founder / AI System Architect (part-time)} & \textit{2015 -- Present} \\
+  \end{tabular*}\vspace{-2pt}
+  \begin{itemize}[leftmargin=0.2in, topsep=3pt]
+    \item Led end-to-end AI systems for \textbf{hydrology monitoring, reservoir \& flood-control dispatch, industrial drainage}; deployed across municipal / industrial customers in multiple countries.
+    \item Architected a three-tier forecasting stack -- \textbf{site-level near-term warning, basin-level 24h day-ahead forecasting, multi-source fusion validation}; full MLOps (tracking, registry, canary rollout, \textbf{metric-regression auto-rollback}) for safe iteration during flood season.
+    \item Built unified telemetry and streaming pipeline over \textbf{1,000+ devices}: dedup, QC tagging, windowed feature derivation; features to time-series DB, raw to object storage for basin-wide replay.
+    \item Deployed \textbf{on-device 1D-CNN} (PyTorch + INT8) for thermal-drift compensation; MAE \textbf{reduced 15\%} in field A/B.
+    \item \textbf{Patents:} Co-inventor on 3 granted patents on ML drift compensation and EMI suppression (2017--2023).
+  \end{itemize}
+
+  \vspace{3pt}
+  \vspace{-3pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{SGLang (Open-source LLM serving framework)} & Mountain View, CA (remote) \\
+    \textit{AI Infrastructure Engineer} & \textit{Aug 2025 -- Feb 2026} \\
+  \end{tabular*}\vspace{-2pt}
+  \begin{itemize}[leftmargin=0.2in, topsep=3pt]
+    \item Added \textbf{GLM-Image multi-GPU Sequence Parallelism (SP)} support (\textbf{\#18077}), enabling sharded inference at industrial resolution with reproducible latency / VRAM baselines.
+    \item Fixed high-concurrency FD leak in HTTP utils (\textbf{\#12047}): 5k requests / 100 threads stress test, 0 failures, p99 < 30 ms.
+    \item Authored \textbf{Qwen} SP/TP performance benchmarks providing quantitative baselines for parallelism trade-offs.
+  \end{itemize}
+
+\vspace{-2pt}
+\end{itemize}
+
+% ---------- Skills ----------
+\section{Core Skills (aligned with JD)}
+\noindent\small
+\textbf{Knowledge Base \& RAG:} structured QA curation, retrieval eval, FAISS / vector search, chunking, re-ranking, traceable answers \\
+\textbf{LLM / Small Models:} LLaMA / Qwen fine-tuning (LoRA, QLoRA), INT8 quantization, prompt engineering, on-device 1D-CNN \\
+\textbf{Agent Engineering:} LLM orchestration, tool calls, retrieve+generate+verify loops, automated eval, canary + rollback \\
+\textbf{Serving \& Deployment:} FastAPI, Docker, on-prem deployment, MLflow, structured logs, dashboards, CI/CD \\
+\textbf{AI Infra:} PyTorch, CUDA, SGLang, SP/TP parallelism, perf baselines and regression detection \\
+\textbf{Domain:} data modeling for energy / infrastructure (hydrology, flood control, reservoir dispatch), multi-source fusion
+
+\vspace{-2pt}
+
+% ---------- Publications ----------
+\section{Selected Publications (First / Co-Author, Peer-Reviewed)}
+\begin{itemize}[leftmargin=0.2in, itemsep=1pt]
+  \item \small \textbf{Cheng Y.}, Huang C., et al. Longitudinal multimodal outcome prediction. \textit{npj Imaging}, \textbf{2026}.
+  \item \small \textbf{Cheng Y.}, Zheng W., et al. Unsupervised denoising via Noise2Noise. \textit{Biomed.\ Optics Express}, \textbf{2024}.\quad(14 citations)
+  \item \small \textbf{Cheng Y.}, Huang C., et al. Dual-scan 3D reconstruction. \textit{IEEE Trans.\ UFFC}, \textbf{2023}.\quad(21 citations)
+  \item \small Zhang H., ..., \textbf{Cheng Y.}, et al. Multimodal automated acquisition and generative analysis. \textit{IEEE Trans.\ Medical Imaging}, \textbf{2025}.
+\end{itemize}
+\vspace{1pt}
+\noindent\small 11 SCI papers; Google Scholar citations $\approx$ 100
+
+\end{document}
